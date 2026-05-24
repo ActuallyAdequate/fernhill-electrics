@@ -9,9 +9,9 @@
 	<body>
 
 		<div class="top-bar">
-			<a href="mailto:hello@fernhillelectrics.com.au" class="top-bar-item">
+			<a href="mailto:tj@fernhillelectrics.com.au" class="top-bar-item">
 				<img class="icon" src="media/mail-svgrepo-com.svg" alt="E:">
-				hello@fernhillelectrics.com.au
+				tj@fernhillelectrics.com.au
 			</a>
 
 			<a href="tel:0401434915" class="top-bar-item">
@@ -20,31 +20,63 @@
 			</a>
 		</div>
 		<section class="hero">
-			<h1>FERNHILL<br>ELECTRICS</h1>
-		</section>
+			<!-- Render the card as an actual element next to the heading -->
+			<img src="media/card.svg" alt="Fernhill Card" class="hero-card-img">
 
-		<section class="info-split">
+			<h1>
+				<span>FERNHILL</span>
+				<span>ELECTRICS</span>
+			</h1>
+		</section>
+		<section id="info" class="info-split">
 			<div class="aside-info">
 				<h3>Service Area</h3>
-				<p>Proudly serving [Region] and surrounds:</p>
-				<ul>
-					<li>Suburbs A, B, C</li>
-					<li>City Center</li>
-					<li>Industrial Zones</li>
-				</ul>
+				<p>Proudly serving Melbourne's East:</p>
+				<div class="map">
+					<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d201795.9013849879!2d145.17856346879398!3d-37.78861114440355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc762d47aa39dd3f%3A0x749b61133474147b!2sFernhill%20Electrics!5e0!3m2!1sen!2sau!4v1779590365531!5m2!1sen!2sau" width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+				</div>
 				<hr>
 				<h3>Reviews</h3>
-				<div style="background: #f4f4f4; padding: 20px; font-style: italic;">
-					"Placeholder for Google/FB Review Widget"
-				</div>
+
+				<a href="https://maps.app.goo.gl/Won9YZSJmBzgRATp8" class="google-review-card" target="_blank" rel="noopener">
+					<div class="review-header">
+						<div class="reviewer-meta">
+							<span class="reviewer-name">Harrison Z.</span>
+						</div>
+
+						<!-- Load the logo directly -->
+						<img src="media/google.svg" alt="Google" class="google-icon">
+					</div>
+
+					<div class="star-rating-row">
+						<!-- Render 5 clean stars side-by-side -->
+						<img src="media/star.svg" alt="Star" class="star-icon">
+						<img src="media/star.svg" alt="Star" class="star-icon">
+						<img src="media/star.svg" alt="Star" class="star-icon">
+						<img src="media/star.svg" alt="Star" class="star-icon">
+						<img src="media/star.svg" alt="Star" class="star-icon">
+					</div>
+
+					<p class="review-body-text">
+						"We had TJ come do fittings, lighting and appliances for our kitchen renovation. He did a fantastic job and we are really happy with the results.  We will definitely be getting him back for other electrical work for the house."
+					</p>
+
+					<div class="review-footer">
+						<span class="verified-text">Posted on Google Maps</span>
+					</div>
+				</a>
 			</div>
 
 			<div class="main-about">
 				<div class="about-flex-container">
+					<div class="button-wrapper-div">
+						<a href="#contact" class="btn-gold">Contact Me</a>
+					</div>
+
 					<div class="about-text">
-						<h2>Friendly, Personal Service</h2>
-						<p>I'm the owner-operator of <strong>Fernhill Electrics</strong>. When you call, you speak directly to me, and when the job is done, it's done to my personal standard of excellence.</p>
-						<p>With years of experience in residential and industrial settings, I focus on safety, clear communication, and leaving every worksite cleaner than I found it. Whether it's a flickering light or a full switchboard upgrade, I'm here to help.</p>
+						<h2>Our Service</h2>
+						<p><strong>Fernhill Electrics</strong>
+						is the goto for all your domestic electrical needs. We specialise in residential lighting and power upgrades, EV chargers, switchboard upgrades, and emergency fault finding. We are licensed in new data installations, such as data racks, POE cameras, and new data points. Give us a call for any of your electrical needs</p>
 					</div>
 
 					<div class="about-image-wrapper">
@@ -55,76 +87,49 @@
 		</section>
 
 		<section class="jobs-section">
-			<div class="container">
+			<div class="jobs-container">
 				<h2>How Can I Help?</h2>
-				<div class="job-grid">
-					<div class="job-card">
-						<h3>Residential</h3>
-						<p>Safety switches, LED lighting, and home renovations.</p>
-					</div>
-					<div class="job-card" style="background: #f9f9f9;">
-						<h3>Commercial</h3>
-						<p>Office fit-outs, maintenance, and testing & tagging.</p>
-					</div>
-					<div class="job-card">
-						<h3>Industrial</h3>
-						<p>3-Phase power, fault finding, and heavy machinery setup.</p>
-					</div>
+
+				<!-- The Graphic Content -->
+				<div class="house-graphic-wrapper">
+					<img src="media/house.png" alt="Fernhill Electrics Services Breakdown Diagram" class="house-infographic">
 				</div>
 			</div>
 		</section>
-
 		<section class="contact-section" id="contact">
-			<div class="container">
-				<h2 style="text-align:center; margin-bottom: 40px; color: white;">Get in Touch</h2>
 
-				<div class="contact-grid">
-					<div class="direct-contact-card">
-						<h3 style="margin-top:0; margin-bottom: 25px;">Reach Out Directly</h3>
-						<div class="contact-method">
-							<a href="tel:0401434915">
-								<img class="icon" src="media/phone-svgrepo-com.svg" alt="P:">
-								<div>
-									<span>Call or Text</span>
-									<strong>
-										0401434915
-									</strong>
-								</div>
-							</a>
+			<div class="direct-contact-card">
+				<h3 style="margin-top:0; margin-bottom: 25px;">Reach Out Directly</h3>
+				<div class="contact-method">
+					<a href="tel:0401434915">
+						<img class="icon" src="media/phone-svgrepo-com.svg" alt="P:">
+						<div>
+							<span>Call or Text</span>
+							<strong>
+								0401434915
+							</strong>
 						</div>
-						<div class="contact-method">
+					</a>
+				</div>
+				<div class="contact-method">
 
-							<a href="mailto:hello@fernhillelectrics.com.au">
-								<img class="icon" src="media/mail-svgrepo-com.svg" alt="E:">
-								<div>
-									<span>Email Us</span>
-									<strong>hello@fernhillelectrics.com.au</strong>
-								</div>
-							</a>
+					<a href="mailto:tj@fernhillelectrics.com.au">
+						<img class="icon" src="media/mail-svgrepo-com.svg" alt="E:">
+						<div>
+							<span>Email Us</span>
+							<strong>tj@fernhillelectrics.com.au</strong>
 						</div>
+					</a>
+				</div>
 
-						<div class="response-tag">
-							⚡ Fast Response: Usually within 2 hours
-						</div>
-					</div>
-
-					<div class="form-wrapper">
-						<form action="https://api.staticforms.dev/submit" method="POST">
-							<input type="hidden" name="accessKey" value="YOUR_API_KEY_HERE">
-							<input type="text" name="name" placeholder="Your Name" required>
-							<input type="tel" name="phone" placeholder="Your Phone" required>
-							<input type="email" name="email" placeholder="Your Email" required>
-							<textarea name="message" placeholder="Tell me about the job (e.g. 'I need a new power point in the kitchen')..." rows="5" style="margin-top:15px;"></textarea>
-
-							<button type="submit" class="cta-button" style="border:none; cursor:pointer; width: 100%; margin-top:15px;">Send Booking Request</button>
-						</form>
-					</div>
+				<div class="response-tag">
+					⚡ Fast Response: Usually within 2 hours
 				</div>
 			</div>
 		</section>
 		<footer style="padding: 40px; text-align: center; background: #222; color: #ccc; font-size: 0.8rem;">
 			<p>Fernhill Electrics &copy; 2026 | REC: 37906</p>
-			<p>Email: hello@fernhillelectrics.com.au | Phone: 0401434915</p>
+			<p>Email: tj@fernhillelectrics.com.au | Phone: 0401434915</p>
 		</footer>
 	</body>
 </html>
